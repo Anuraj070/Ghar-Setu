@@ -1,6 +1,10 @@
 # GharSetu (घर सेतु)
 
-> **Homeowner Repair & Renovation Coordination Platform (Prototype Demo)**
+GharSetu turns a homeowner’s repair request into an itemized estimate across five trades. If the AI service is unavailable, the prototype uses CPWD reference rates to keep the estimate available.
+
+[Try GharSetu](https://gharsetu-5vze.onrender.com) · [Run locally](#-getting-started-locally)
+
+**Example** — A homeowner planning to repaint a room can review the work items and benchmark costs before speaking with a contractor. The estimate is a planning aid, not a contractor quote.
 
 [![Live Prototype](https://img.shields.io/badge/Live%20Prototype-Render-success?style=flat-square&logo=render)](https://gharsetu-5vze.onrender.com)
 [![Python](https://img.shields.io/badge/Backend-FastAPI%20%7C%20Python%203.11-blue?style=flat-square&logo=python)](https://fastapi.tiangolo.com)
